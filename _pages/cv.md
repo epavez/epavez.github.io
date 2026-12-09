@@ -31,6 +31,10 @@ Work experience
 Awards
 ======
 
+* Best Industry Paper Award, IEEE International Conference on Image Processing (ICIP) 2026
+
+* Best Student Paper Award finalist, IEEE International Conference on Image Processing (ICIP) 2026
+
 * Best Paper Award 3rd place, Picture Coding Symposium (PCS) 2025
 
 * Best Paper Award, IEEE International Workshop on Multimedia Signal Processing (MMSP) 2024
