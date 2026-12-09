@@ -26,7 +26,7 @@ You can also find my papers on [Google Scholar](https://scholar.google.com/citat
 
 ### Conferences
 
-- S. Fernandez-Menduiña, A. Ziashahabi, E. Pavez, A. Ortega, S. Avestimehr Spend Bits Where Queries Look: KV Cache Vector Quantization with Attention-Preserving Transforms. *AAAI  2027*
+- S. Fernandez-Menduiña, A. Ziashahabi, E. Pavez, A. Ortega, S. Avestimehr.  Spend Bits Where Queries Look: KV Cache Vector Quantization with Attention-Preserving Transforms. *AAAI  2027* [arxiv](https://arxiv.org/abs/2608.04074)
 
 ## 2026 
 
