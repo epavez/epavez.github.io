@@ -22,6 +22,11 @@ You can also find my papers on [Google Scholar](https://scholar.google.com/citat
 * X. Xiong, S. Fernández-Menduina, E. Pavez, A. Ortega, N. Birkbeck, B. Adsumilli. Avoiding Quality Saturation in UGC Compression Using Denoised References. *arXiv*.  [preprint](https://arxiv.org/abs/2511.16876)
 
 ---
+## 2027
+
+### Conferences
+
+- S. Fernandez-Menduiña, A. Ziashahabi, E. Pavez, A. Ortega, S. Avestimehr Spend Bits Where Queries Look: KV Cache Vector Quantization with Attention-Preserving Transforms. *AAAI  2027*
 
 ## 2026 
 
@@ -40,10 +45,10 @@ You can also find my papers on [Google Scholar](https://scholar.google.com/citat
 - Xiong, Xin, Samuel Fernandez-Menduiña, Eduardo Pavez, Antonio Ortega, Neil Birkbeck, Balu Adsumilli. Rate-Distortion Optimization for Ensembles of Non-Reference Metrics. *IEEE ICIP 2026*
 
 - Pakiyarajah, Darukeesan, Samuel Fernandez-Menduiña, Eduardo Pavez, Antonio Ortega, Debargha Mukherjee. FaSST: Fast Sparsifying Secondary Transform *IEEE ICIP 2026*  
-  **Top 3% paper**
+  **Best industry paper award**
 
 - Lu, Wen-Yang, Eduardo Pavez, Antonio Ortega, Roman Chernyak, Shan Liu. Reduced-complexity Adaptive Loop Filtering via Input-dependent Graph Filters. *IEEE ICIP 2026*  
-  **Top 3% paper**
+  **Top 3% paper, Best student paper finalist**
 
 ---
 
